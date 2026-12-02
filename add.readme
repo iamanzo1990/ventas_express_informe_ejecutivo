@@ -1,1 +1,73 @@
+VentaExpress-analisis-de-ventas-Q4-2024
+
+Sales analysis for the fourth quarter of 2024 (October–December) of VentaExpress, an e-commerce company specializing in technology products, operating in Mexico and Colombia.
+The Excel tools and features used include: AutoFilters, Text to Columns, Remove Duplicates, Currency Formatting, the PROPER, SUM, AVERAGE, and COUNT functions, as well as bar and line charts.
+
+The workbook is organized into five tabs: 
+- Datos_Originales (raw, unmodified data), 
+- Datos_Limpios (cleaned data, cleaning transformation applied), 
+- Análisis (metrics calculations), 
+- Visualizaciones (charts and support tables), and 
+- Informe_Ejecutivo (final summarize, findings, methodology, recommendations).
+
+Context & Objective:
+
+Key analytical question: How did VentaExpress's sales perform during the last quarter of the year across cities, months, and product categories, and what strategic decisions can be derived from these findings?
+The analysis shows that sales are relatively evenly distributed across six of the seven markets, while Tulum accounts for only a minimal share of total sales. 
+Additionally, December, which is typically a key month for e-commerce, recorded the lowest sales volume of the quarter.
+
+The objective was to transform raw data into a clear executive report that supports decision-making within the Operations Department.
+
+Data Coverage:
+
+Sales data from October to December 2024 (Q4) was analyzed, covering 753 transactions recorded in the original source file, ventas_q4_2024_raw.csv.
+The dataset includes 7 cities across 2 countries: Mexico (Mexico City, Guadalajara, Monterrey, and Tulum) and Colombia (Bogotá, Medellín, and Cali). Products are classified into 4 categories: laptops, smartphones, headphones, and tablets.
+
+Methodology:
+
+The data cleaning processes included:
+
+- Preserving the original data in the Datos_Originales worksheet and performing all cleaning operations in Datos_Limpios.
+- Standardizing city names using Excel's PROPER fun|ction in a new column, Ciudad corregida (Corrected City), as inconsistencies existed in entries such as "monterrey", "CALI", "TULUM", "GUADALAJARA", and "  Guadalajara" (with leading spaces).
+- Splitting the Producto column into three separate columns (Categoría, Tipo, and Especificaciones), while keeping the original column unchanged. During this process, spelling errors in some product names were also corrected, such as "Telefono" (missing the accent mark).
+- Applying currency formatting ($ xxxx.xx) to Precio unitario (Unit Price) and Monto total (Total Amount).
+- Filling in missing Precio unitario values by dividing Monto total by Cantidad (Quantity), and missing Monto total values by multiplying Precio unitario by Cantidad.
+- Removing exact duplicates using the Remove Duplicates tool; no duplicate rows were found (0).
+
+In the Análisis worksheet, key metrics were calculated using aggregation functions on the cleaned data, including total sales, average sales per transaction, number of transactions, and sales totals and averages broken down by product category, city, and month.
+The results are presented in two charts in the Visualizaciones worksheet: sales by city (bar chart) and monthly sales trends (line chart).
+
+Initial Findings
+
+- Quarter Total Sales: $2,944,620.61
+- Average Sale per Transaction: $3,910.52
+- Transaction Total Number: $753
+- Most Sold Category: Tablet
+- City With More Sales: Monterrey
+- City With Less Sales: Tulum
+- Month With Best Sales: Noviembre
+- Month With Worst Sales: Diciembre
+
+Average price per product category:
+
+Category	Average price
+Laptop	    $ 1,300.55
+Tablet	    $ 1,271.98
+Teléfono	$ 1,256.09
+Auriculares	$ 1,245.16
+
+The key findings are: 
+1) Monterrey, Mexico City, and Guadalajara lead in sales, while Tulum performs significantly below the other markets; 
+2) Sales increased from October to November but declined in December, indicating no year-end sales surge; and
+3) Average prices are relatively similar across product categories, with Laptops having the highest average price.
+
+Recommendations
+
+Sales in Tulum are significantly lower compared to other cities. Therefore, it is recommended to focus sales and marketing efforts on markets with higher sales volumes.
+Additionally, a dedicated sales strategy for December is recommended, including promotions, seasonal campaigns, or priority shipping options, as it was the month with the lowest revenue despite being a commercially important period.
+
+Limitations
+
+- The analysis covers only one quarter, making it impossible to confirm seasonal patterns or compare results against previous periods.
+- Further analysis would benefit from additional data, such as operating costs and profit margins, customer acquisition channels or active marketing campaigns, returns or cancellations, available inventory, and historical data from previous periods.
 
